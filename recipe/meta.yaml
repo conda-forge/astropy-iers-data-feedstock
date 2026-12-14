@@ -1,5 +1,5 @@
 {% set name = "astropy-iers-data" %}
-{% set version = "0.2026.12.7.0.34.41" %}
+{% set version = "0.2026.12.14.0.39.43" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: bf34936dc5ef262c8c897548eb1f3f0d0ef97ccab487bae4ee643e9c77623251
+  sha256: cfbdafbf4f362b76e8e2446308bc689fc2efd56c0057a15a4d06f33464c97563
 
 build:
   noarch: python
